@@ -103,3 +103,6 @@ lib/proof/SC_atomics_extern.v
 zlist/.Makefile.coq.d
 zlist/Makefile.coq
 zlist/Makefile.coq.conf
+
+# Opam switch link
+_opam
